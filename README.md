@@ -1,6 +1,7 @@
 # Lexia: análise de texto como dado
 
 **Autoria:** Prof.ª Dr.ª Maria do Carmo Soares de Lima
+**DOI:** https://doi.org/10.5281/zenodo.25262292
 **Versão:** 1.6.0 · **Licença:** GPL-3
 
 O Lexia é um aplicativo em R Shiny que transforma documentos em dados (decisões judiciais, discursos, notícias, entrevistas) e roda análises clássicas de *text as data* sem que a pessoa usuária precise programar.
