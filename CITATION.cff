@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Se você usar o Lexia em uma pesquisa, cite-o como abaixo."
+title: "Lexia: análise de texto como dado"
+type: software
+authors:
+  - family-names: "Lima"
+    given-names: "Maria do Carmo Soares de"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # preencha com o seu ORCID
+version: "1.6.0"
+date-released: "2026-12-16"
+license: GPL-3.0-or-later
+# repository-code: "https://github.com/USUARIO/lexia"   # preencha depois de criar o repositório
+keywords:
+  - text as data
+  - análise de texto
+  - análise de sentimento
+  - R
+  - Shiny
