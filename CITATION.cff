@@ -5,11 +5,11 @@ type: software
 authors:
   - family-names: "Lima"
     given-names: "Maria do Carmo Soares de"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"   # preencha com o seu ORCID
+    orcid: "https://orcid.org/0000-0002-5480-3103"  
 version: "1.6.0"
 date-released: "2026-12-16"
 license: GPL-3.0-or-later
-# repository-code: "https://github.com/USUARIO/lexia"   # preencha depois de criar o repositório
+repository-code: "https://github.com/Maria1903/lexia"  
 keywords:
   - text as data
   - análise de texto
