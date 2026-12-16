@@ -1,0 +1,43 @@
+/* Lexia: ajustes de interface | Prof.ª Dr.ª Maria do Carmo Soares de Lima */
+
+/* Caixas de indicadores compactas */
+.lexia-caixa { min-height: 0 !important; }
+.lexia-caixa .value-box-area { padding: .6rem .9rem !important; }
+.lexia-caixa .value-box-title { font-size: .85rem; margin-bottom: .1rem; }
+.lexia-caixa .value-box-value { font-size: 1.5rem; line-height: 1.2; margin-bottom: 0; }
+.lexia-caixa .value-box-showcase { padding: .6rem !important; max-width: 70px; }
+.lexia-caixa .value-box-showcase svg, .lexia-caixa .value-box-showcase i { font-size: 1.6rem; height: 1.6rem; width: auto; }
+
+/* Dois painéis com divisória arrastável */
+.lexia-split { display: flex; align-items: stretch; margin-bottom: 1rem; }
+.lexia-pane { min-width: 0; display: flex; flex-direction: column; }
+.lexia-pane > .card { flex: 1 1 auto; margin-bottom: 0; }
+.lexia-gutter { flex: 0 0 12px; cursor: col-resize; position: relative; touch-action: none; }
+.lexia-gutter::after {
+  content: ""; position: absolute; top: 35%; bottom: 35%; left: 5px; width: 3px;
+  border-radius: 3px; background: #c4cfdb;
+}
+.lexia-gutter:hover::after, .lexia-gutter.ativo::after { background: var(--bs-primary); top: 10%; bottom: 10%; }
+
+/* Barra lateral com largura ajustável */
+.bslib-sidebar-layout { position: relative; }
+.lexia-sb-handle {
+  position: absolute; top: 0; bottom: 0; width: 8px; z-index: 10; cursor: col-resize; touch-action: none;
+  left: calc(var(--_sidebar-width, 300px) - 4px);
+}
+.lexia-sb-handle:hover, .lexia-sb-handle.ativo { background: rgba(31, 78, 121, .18); }
+.bslib-sidebar-layout.sidebar-collapsed > .lexia-sb-handle { display: none; }
+
+/* Gráficos com altura ajustável: arraste o canto inferior direito */
+.shiny-plot-output { resize: vertical; overflow: hidden; min-height: 180px; }
+
+/* Tabelas mais compactas */
+table.dataTable { font-size: .9rem; }
+div.dataTables_wrapper div.dataTables_filter { text-align: left; }
+
+/* Telas estreitas: painéis empilhados */
+@media (max-width: 768px) {
+  .lexia-split { flex-direction: column; }
+  .lexia-gutter, .lexia-sb-handle { display: none; }
+  .lexia-pane { flex: 1 1 auto !important; margin-bottom: 1rem; }
+}
